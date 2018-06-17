@@ -1,7 +1,7 @@
 Welcome to the spring-data-jpa-guide wiki!
 
 https://vladmihalcea.com/the-best-way-to-lazy-load-entity-attributes-using-jpa-and-hibernate/
-
+````
 
 Hello,
 I am working with Wildfly 11 which uses hibernate 5.1.10
@@ -57,3 +57,4 @@ hibernate {
         return parent;
     }
 
+````
