@@ -31,14 +31,18 @@
     @GetMapping("test/saveUser")
     public String testSaveUser(Long name) throws InterruptedException {
         User user = userRepository.findById(1L).get();
+       // user.getVersion()==0,这个时候version是数据里面的
         user.setName(RandomUtils.nextInt(1, 100000) + "aaaaaaaaaaaa" + name);
         userRepository.save(user);
-
+        //这个时候user对象里面的version已经是最新的了，发生了变化 version=1
         user.setName(RandomUtils.nextInt(1, 100000) + "bbbbbbbbbbb" + name);
         userRepository.save(user);
+        //这个时候version已经变成user.getVersion()==2了
         return "Success";
     }
 //为什么这个是没问题的呢？因为open in view 导致user一直在同一个PersistenceContext里面，而session会自己改PersistenceContext里面user的版本号；
+
+
 ````
 #### 代码示例一种存在的几个问题：
 1. 首先CompletableFuture在使用的时候一定要加异常处理，否则发生异常的时候，日志没有任何体现。
