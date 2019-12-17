@@ -93,5 +93,5 @@ public class Book implements Identifiable<Long> {
 The isbn property is also a @NaturalId, therefore, it should be unique and not nullable. Both equals and hashCode use the isbn property in their implementations.
 ##### 3. 应用场景
 1. 期待跨session共享entity的时候，并且是用set或者类似hashTable的时候，不期待业务对象重复，可以考虑。
-
+2. 一般情况下个人不建议去实现这两个，不过也有人说最好实现，但是个人观点当用到这个场景再说，没必要一定要去实现，这个欢迎大家一起讨论
 
