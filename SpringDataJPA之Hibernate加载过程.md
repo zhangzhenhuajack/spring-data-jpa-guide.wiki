@@ -12,11 +12,12 @@ SpringBoot中jpa加载类图
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/8.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/9.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/10.png)
-![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/11.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/12.png)
+####### 加载一些Hibernate的JPA所需要的一些实现类
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/13.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/14.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/15.png)
-##### 启动成功之后通过@PersistenceUnit和@@PersistenceContext可以获得想要的EntityManager
+###### 用一句话来讲就是Spring Boot 自动加载了Spring Data JPA加载Hibernate JPA Boot方式 参考：https://docs.jboss.org/hibernate/orm/5.2/userguide/html_single/Hibernate_User_Guide.html#bootstrap-jpa
+##### 启动成功之后通过@PersistenceUnit和@PersistenceContext可以获得想要的EntityManager
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/16.png)
 ![](https://github.com/zhangzhenhuajack/spring-data-jpa-guide/blob/master/images/hibernate_bootstrap/17.png)
